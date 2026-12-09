@@ -1,0 +1,44 @@
+{
+  "gerado_em": "2026-12-09 13:39",
+  "python": "3.13.18",
+  "versoes": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "geopandas": "1.2.1",
+    "libpysal": "4.15.1",
+    "spreg": "1.9.2"
+  },
+  "fontes": [
+    "https://apisidra.ibge.gov.br/values/t/10295/n6/all/v/13431/p/2022/c2/6794/c86/95251/c58/95253",
+    "https://apisidra.ibge.gov.br/values/t/10296/n6/all/v/13604/p/2022/c2/6794/c86/95251/c386/all",
+    "https://apisidra.ibge.gov.br/values/t/4709/n6/all/v/93/p/2022",
+    "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37/p/2021",
+    "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2021",
+    "https://apisidra.ibge.gov.br/values/t/9923/n6/all/v/93/p/2022/c1/all",
+    "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/nivel_socioeconomico/INSE_2023_municipios.xlsx",
+    "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2022/Brasil/BR/BR_Municipios_2022.zip",
+    "https://raw.githubusercontent.com/kelvins/municipios-brasileiros/main/csv/municipios.csv",
+    "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2021_csv.zip",
+    "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2022_csv.zip",
+    "https://s3.sa-east-1.amazonaws.com/ckan.saude.gov.br/SIM/csv/Mortalidade_Geral_2023_csv.zip"
+  ],
+  "arquivos": {
+    "divulgacao_anos_iniciais_municipios_2023.zip": "866c50e858e5f4d3d0b7b380c3adc05b56f6137360d7830e23dae72284e8c9f4",
+    "BR_Municipios_2022.zip": "9c904fa1feb978a89042bfecd7758e571266f285d6122a4ff02ffe37bffb76a2",
+    "INSE_2023_municipios.xlsx": "a8b9eef6d32d51e14f8bcfc3892a776efa406dbe48a7b703e8d4f54c62cdddaa",
+    "divulgacao_anos_finais_municipios_2023.zip": "bb3b7d8a176e89f1208c6277fceed2a79724c04c11513ef5ce083fb44a861986",
+    "divulgacao_ensino_medio_municipios_2023.zip": "2ba873fca465dc75d2a8b64559c711cf5685c960e1c6a88c655d449f05f30afc",
+    "processados/urbanizacao2022.csv": "ad699bf7e3de3017349ccc312d33b6cc072ed094678bc9f886cf128ac9bd96db",
+    "processados/renda2022.csv": "56a6796b61a7a69646bf1e3e573bca9c629c1a7b61e7956cb7479c60c6120493",
+    "processados/sedes_municipais.csv": "22bd03d004361329f69ddfa3f6c99cd53012aa53972a172e10b141288ad0b1fe",
+    "processados/sim_municipio_2023.csv": "7cede6acf419117d8c0a16903ac7b95cb315fdb1a8d71033525e903b6dc36b53",
+    "processados/pib2021.csv": "fbd4fb359dede648de998cd7e2e0f751a932a2e2abae334e0d9214b907407c60",
+    "processados/pop2022.csv": "b94021408f886b2db64682c08c84114fc845b4530110d954f4d3965bd2b65a45",
+    "processados/pop2021.csv": "8aaef75748f5bfa36b4b06d30464062861c5842b155aafd45f5fda64b47c0d24",
+    "processados/inse2023.csv": "6bfcf884a8b543e0695793a0f217122502b9f72fafea22f88772cf29de766b77",
+    "processados/pobreza2022.csv": "3b5f186d2b058e385699e64d90db696cd4568f3718d8529f1b0ba2fb08c94794",
+    "processados/sim_municipio_2021.csv": "4ce637ffb892b8b11f08db33d53251e0b34f0ed0354c454b44e6bbd888d284ab",
+    "processados/base_municipal_final.csv": "ae1640d0da284c076abc2900764fb932ce0104c828316b86bbbe41813c11c5c4",
+    "processados/sim_municipio_2022.csv": "335788ae1cd6f51cd4b891157d9f59a8d5c567b7bd382ba9c79a982d9619dbb5"
+  }
+}
